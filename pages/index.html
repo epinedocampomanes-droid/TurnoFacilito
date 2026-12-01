@@ -10,10 +10,11 @@
   <link rel="stylesheet" href="../css/styles.css">
   <script src="../js/main.js" defer></script>
 </head>
+
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
   <div class="app-shell">
-    <!-- ENCABEZADO Y NAVEGACIÓN: elementos semánticos de HTML5 -->
+
     <aside class="sidebar" aria-label="Menú lateral">
       <button class="brand" type="button" data-go="Inicio" aria-label="TurnoFacilito, ir al inicio">
         <img class="brand-mark" src="../assets/icons/TurnoFacilito_Logo.jpg" alt="" width="38" height="38">
@@ -43,7 +44,6 @@
       </header>
       <main id="contenido" class="main-content" tabindex="-1">
         <div class="navigation-back"><button id="volver-pagina" class="btn btn-secondary nav-back-btn" type="button" data-action="volver-pagina" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7M5 12h14"/></svg> Volver a la página anterior</button></div>
-        <!-- INICIO: el contenido y su estructura existen en HTML ANTES de ejecutar JavaScript. -->
         <section id="vista-inicio" class="page home-page" aria-labelledby="titulo-inicio">
           <section class="welcome-banner" aria-labelledby="titulo-inicio">
             <div class="welcome-copy">
@@ -88,7 +88,6 @@
           </section>
         </section>
 
-        <!-- ESTABLECIMIENTOS: HTML5 define el buscador y los controles; JS filtra los resultados. -->
         <section id="vista-establecimientos" class="page" aria-labelledby="titulo-establecimientos" hidden>
           <div class="page-title"><span class="eyebrow">ENCUENTRA TU ESTABLECIMIENTO</span><h1 id="titulo-establecimientos">Establecimientos disponibles</h1>
             <p class="lead">Explora <span id="total-sedes-descripcion">12</span> sedes reales de Lima Metropolitana.</p>
@@ -110,7 +109,6 @@
           <div id="resultado-sedes" class="list-stack" aria-live="polite" aria-relevant="additions text"></div>
         </section>
 
-        <!-- GUÍA DE USO: contenido estático y preguntas frecuentes sin depender de JS. -->
         <section id="vista-ayuda" class="page narrow" aria-labelledby="titulo-ayuda" hidden>
           <div class="page-title"><span class="eyebrow">CENTRO DE AYUDA</span><h1 id="titulo-ayuda">Cómo usar TurnoFacilito</h1><p class="lead">Un recorrido sencillo para solicitar y administrar turnos.</p></div>
           <div class="help-steps">
@@ -127,7 +125,6 @@
           <button type="button" class="btn btn-primary" data-go="Establecimientos">Comenzar →</button>
         </section>
 
-        <!-- Aquí se visualizan detalles, turnos, historial y otras pantallas cuyos datos varían. -->
         <div id="vista-interactiva" hidden></div>
         <footer class="site-footer" aria-label="Pie de página"><div class="footer-top"><div><strong>TurnoFacilito</strong><p>Gestor inteligente de colas y tiempos de espera</p></div><nav aria-label="Información del proyecto"><button type="button" data-go="Privacidad">Privacidad</button><button type="button" data-go="Términos">Términos</button><button type="button" data-go="Contacto">Contacto</button></nav></div><div class="footer-bottom"><span>© 2026 TurnoFacilito. Todos los derechos reservados.</span><span>Proyecto académico sin conexión con sistemas oficiales de atención. Cupos y esperas referenciales. Usa datos ficticios.</span></div></footer>
       </main>
@@ -137,9 +134,7 @@
     <div class="toast" id="mensaje" role="status" aria-live="polite" hidden></div>
     <div id="contenedor-modal"></div>
   </div>
-
-  <!-- PLANTILLAS HTML: los formularios tienen etiquetas, inputs y estructura semántica. -->
-  <!-- JavaScript inserta los nombres y opciones según la institución seleccionada. -->
+x
   <template id="plantilla-servicio">
     <section class="page narrow" aria-labelledby="titulo-servicio">
       <button type="button" class="back-link" data-go="Detalle">← Volver al establecimiento</button>
